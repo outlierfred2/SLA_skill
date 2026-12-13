@@ -5,7 +5,7 @@ description: Write or revise concise, consistently gradable, auditor-facing rubr
 
 # Write clear, consistently gradable rubrics
 
-- Base criteria on the task prompt, supplied deliverables, customer requirements, and grading rules. Verify that every supplied deliverable and customer requirement has scoring coverage. Cover each material requirement once and preserve the scoring scheme. Flag any coverage gaps or conflicts.
+- Base criteria on the supplied project requirements, deliverable specifications, customer requirements, and grading rules. Ensure every material requirement has scoring coverage without introducing unsupported expectations. Cover each material requirement once and preserve the scoring scheme. Flag any coverage gaps or conflicts.
 - Respect the requested revision scope. Leave out-of-scope criteria untouched, and build on the latest approved version rather than reintroducing rejected or superseded proposals. Do not infer a preference from changes that were outside the review scope.
 - Write for the auditor evaluating the contributor's submitted work. State what to inspect and what evidence earns each score. Keep contributor instructions and workflow guidance in the Spec Doc.
 - For independently scored requirements, ask, “Can the submitted work satisfy one requirement while failing another?” Split genuinely independent scoring decisions. For binary scoring, assign full credit for Met and zero for Not met.
